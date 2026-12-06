@@ -1,5 +1,3 @@
-(
-echo Data/
-echo __pycache__/
-echo .ipynb_checkpoints/
-) > .gitignore
+Data/
+__pycache__/
+.ipynb_checkpoints/
